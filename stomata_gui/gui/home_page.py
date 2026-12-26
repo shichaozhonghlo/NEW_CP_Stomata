@@ -17,7 +17,7 @@ class HomePage(QWidget):
 
         self._logo_pix = QPixmap("images/UI/qiushu.png")
 
-        self._intro_pix = QPixmap(r"I:\05-全同胞气孔标记\气孔小论文上传代码\ultralytics-yolo11-main-stomata\stomata_gui\images\tmp\homepage.png")
+        self._intro_pix = QPixmap("images/tmp/homepage.png")
 
         self._build_ui()
 
