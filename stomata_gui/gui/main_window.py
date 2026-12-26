@@ -35,14 +35,14 @@ class MainWindow(QMainWindow):
 
         self.image_page = ImageDetectPage(self.detector)
 
-        self.tabs.addTab(self.home_page, "主页")
-        self.tabs.addTab(self.image_page, "图片检测")
+        self.tabs.addTab(self.home_page, "Home")
+        self.tabs.addTab(self.image_page, "Image Detection")
 
     def change_model(self):
 
         file_path, _ = QFileDialog.getOpenFileName(
             self,
-            "选择模型",
+            "Select Model",
             "",
             "*.pt"
         )

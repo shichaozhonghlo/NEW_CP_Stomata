@@ -28,7 +28,7 @@ class HomePage(QWidget):
         main_layout.setSpacing(10)
 
         title = QLabel("Catalpa Bungei Stomatal Detection System")
-        title.setFont(QFont("KaiTi", 20))
+        title.setFont(QFont("Times New Roman", 20))
         title.setAlignment(Qt.AlignCenter)
 
         self.logo_label = QLabel()
@@ -42,7 +42,7 @@ class HomePage(QWidget):
         bottom_layout = QHBoxLayout()
 
         self.model_label = QLabel(f"Current model：{self.model_path}")
-        self.model_label.setFont(QFont("KaiTi", 13))
+        self.model_label.setFont(QFont("Times New Roman", 13))
 
         change_btn = QPushButton("Switch Model")
         record_btn = QPushButton("View Results")

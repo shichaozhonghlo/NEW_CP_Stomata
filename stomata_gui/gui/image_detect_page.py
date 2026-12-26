@@ -21,7 +21,7 @@ class ImageDetectPage(QWidget):
         self.detector = detector
         self.output_size = output_size
 
-        # 当前图像路径
+        # Current image path
         self.current_image = None
 
         self.conf = 0.25
@@ -34,7 +34,7 @@ class ImageDetectPage(QWidget):
         main_layout = QVBoxLayout(self)
 
         title = QLabel("Single Image Stomatal Detection")
-        title.setFont(QFont("KaiTi", 16))
+        title.setFont(QFont("Times New Roman", 16))
         title.setAlignment(Qt.AlignCenter)
 
         img_layout = QHBoxLayout()
@@ -57,11 +57,11 @@ class ImageDetectPage(QWidget):
         img_layout.addWidget(left_box)
         img_layout.addWidget(right_box)
 
-        # ---------- 结果 ----------
+        # ---------- Result ----------
         self.result_label = QLabel("Detection result: not detected")
-        self.result_label.setFont(QFont("KaiTi", 13))
+        self.result_label.setFont(QFont("Times New Roman", 13))
 
-        # ---------- 按钮 ----------
+        # ---------- Buttons ----------
         btn_layout = QHBoxLayout()
 
         upload_btn = QPushButton("Select Image")
