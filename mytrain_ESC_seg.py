@@ -7,9 +7,9 @@ if __name__ == '__main__':
     model = YOLO('I:/ultralytics-yolo11-main/ultralytics/cfg/models/11/yolo11-C3k2-ESC-seg.yaml') # YOLO11
     model.load('yolo11n-seg.pt') # loading pretrain weights
     model.train(data='I:/05-全同胞气孔标记/ultralytics-yolo11-main/ultralytics/cfg/datasets/coco8-seg-new.yaml',
-                imgsz=480,
+                imgsz=640,
                 epochs=2000,
-                batch=2,
+                batch=8,
                 close_mosaic=0, 
                 workers=8,  
                 # device='0,1', 
@@ -22,7 +22,7 @@ if __name__ == '__main__':
                 name='exp',
                 cache=True,
                 amp=True,
-                lr0=0.005,
+                lr0=0.01,
 
                degrees=45,
                scale=0.8,
